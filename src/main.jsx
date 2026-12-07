@@ -16,7 +16,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
 import AppRouter from "./Routes/AppRouter.jsx";
-import { ThemeProvider } from "./context/ThemeContext.jsx";
+import { ThemeProvider } from "./Context/ThemeContext.jsx";
 
 import "./index.css";
 
